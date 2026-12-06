@@ -1,0 +1,15 @@
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+client_secret_*.json
+credentials*.json
+*.bak
+*.tmp
