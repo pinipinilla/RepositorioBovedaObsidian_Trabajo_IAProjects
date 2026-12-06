@@ -9,7 +9,6 @@ Reglas: [[CLAUDE]] · Cronología: [[log]] · Portada: [[Inicio]]
 ## Proyectos de empresa
 
 - [[SplitDocumento]] — activo · `C:\trabajo\AIProjects\SplitDocumento` · Pipeline Python OpenXML para restaurar imágenes, dividir un `.docx` consolidado en 489 procedimientos y validar integridad.
-- [[ScriptsInterflora]] — especificado · `C:\trabajo\ScriptsInterflora` · Script Python pendiente de implementar para consultar pedidos pendientes en FloristGate/SWAN API y notificar por Slack.
 
 ## Arquitectura transversal
 

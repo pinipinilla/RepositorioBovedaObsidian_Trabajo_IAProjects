@@ -23,7 +23,3 @@ Creada la estructura base LLM-Wiki de empresa en `F:\BovedasObsidian\Trabajo`:
 
 Documentados flujo de 3 fases (`Agents.md`/`Goals.md`), pipeline OpenXML (`restore_consolidated_images.py`, `split_docx.py`, `validate_docx.py`, `validate_batch.py`), estado actual (489 `.docx` en `procedimientos/`) y errores resueltos.
 
-## [2026-12-06 14:28] [gemini] [equipo1] [ScriptsInterflora] | Alta inicial desde handoff de Claude
-
-Importado contexto técnico desde `.handoff/handoff-2026-06-24-1038.md` (API FloristGate/SWAN + Slack DM) redactando datos personales y dejando visibles las decisiones abiertas para implementar en cualquier equipo o agente.
-
